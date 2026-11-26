@@ -42,3 +42,5 @@ Thumbs.db
 # RadLex browser build
 site/_build/
 .robot/
+/TODO.md
+/.claude/todo/.watermark.prev.json
