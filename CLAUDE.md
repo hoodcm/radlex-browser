@@ -45,7 +45,7 @@ Run `python3 -m pytest tests -q` before a commit.
 
 ## Before starting work
 
-Read `CONTEXT.md`, which is head-form and small. Grep `TODO.md` for `## Start here` and `## Continuation` and read those sections only, because `/next` owns full triage.
+Read `CONTEXT.md`, which is head-form and small. Grep `TODO.md` for `## Start here` and read that section only because `/next` owns full triage.
 
 ## After completing a task
 
