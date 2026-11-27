@@ -1,6 +1,6 @@
 # CONTEXT.md
 
-## What this is
+## Overview
 
 The code for a fast static replacement of the radlex.org term browser. This repository owns the generator and the browser runtime only. The ontology comes from the newest version tag of `RSNA/RadLex`, the plans and shared contracts live in `~/GitHub/anatomy-ontology/radlex/docs/plans/`, and the `radlex` design token instance lives in the design-tools skill under `~/.claude`.
 
